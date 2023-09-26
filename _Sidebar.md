@@ -1,1 +1,1 @@
-Flat 
+<a href="https://github.com/Elay-Tech/ICLC/wiki/Flat">Flat View</a>
